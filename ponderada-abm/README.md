@@ -1,7 +1,7 @@
 # Ponderada: um Transformer para o abM
 
-**Nome:** (seu nome)
-**Matrícula:** (sua matrícula)
+**Nome:** Eduardo Jesus Tavares Sant'Anna
+**Matrícula:** A2025.1A.0230
 
 ## Como rodar os testes
 
