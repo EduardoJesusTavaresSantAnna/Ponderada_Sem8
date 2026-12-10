@@ -8,6 +8,16 @@ com um M numa posição sorteada, em que a resposta é a letra que está `gap` p
 
 Minha variante (definida pela matrícula): **gap = 2** e **k = 2** símbolos (a e b).
 
+## Um Transformer resolve o abM melhor que uma RNN?
+
+### Resposta da pergunta do card: "Um Transformer resolve o abM melhor que uma RNN? O que os seus próprios números sustentam, e o que não sustentam?"
+
+Com os dados e as configurações deste experimento, o Transformer **não resolveu o abM melhor** que a RNN. Os três modelos tiveram **100% de acerto** no teste do abM e também 100% em cada faixa de distância avaliada. No teste com sequências de comprimento 40, os três também tiveram 100% de acerto.
+
+Os números mostram um empate nesta tarefa e nesta execução. O Transformer tinha 17.314 parâmetros, a RNN 12.770 e a LSTM 15.938; portanto, o resultado também não mostra que o Transformer seja menor. Esses dados não permitem concluir que os modelos terão o mesmo desempenho em outras tarefas ou configurações, nem que um deles seja melhor em geral.
+
+Em palavras simples: **neste experimento, Transformer, RNN e LSTM empataram. Os resultados não sustentam dizer que o Transformer é melhor.**
+
 ## Como rodar os testes
 
 Dentro da pasta `ponderada-abm`:
